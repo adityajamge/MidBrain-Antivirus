@@ -1,0 +1,139 @@
+self.ThreatRow1
+
+self.ThreatsRows = []
+
+for i in range(0 len(database)):
+    self.ThreadRows[i] = QWidget(self.widget_248)
+    self.ThreatRows[i].setMinimumSize(QSize(928, 50))
+    self.ThreatRows[i].setMaximumSize(QSize(928, 50))
+
+
+self.ThreatRow1 = QWidget(self.widget_248)
+        self.ThreatRow1.setObjectName(u"ThreatRow1")
+        self.ThreatRow1.setMinimumSize(QSize(928, 50))
+        self.ThreatRow1.setMaximumSize(QSize(928, 50))
+        self.horizontalLayout_359 = QHBoxLayout(self.ThreatRow1)
+        self.horizontalLayout_359.setSpacing(0)
+        self.horizontalLayout_359.setObjectName(u"horizontalLayout_359")
+        self.horizontalLayout_359.setContentsMargins(0, 0, 0, 0)
+        self.widget_250 = QWidget(self.ThreatRow1)
+        self.widget_250.setObjectName(u"widget_250")
+        self.widget_250.setMinimumSize(QSize(100, 0))
+        self.widget_250.setMaximumSize(QSize(100, 16777215))
+        self.horizontalLayout_360 = QHBoxLayout(self.widget_250)
+        self.horizontalLayout_360.setSpacing(0)
+        self.horizontalLayout_360.setObjectName(u"horizontalLayout_360")
+        self.horizontalLayout_360.setContentsMargins(0, 0, 0, 0)
+        self.frame_121 = QFrame(self.widget_250)
+        self.frame_121.setObjectName(u"frame_121")
+        self.frame_121.setFrameShape(QFrame.StyledPanel)
+        self.frame_121.setFrameShadow(QFrame.Raised)
+        self.horizontalLayout_452 = QHBoxLayout(self.frame_121)
+        self.horizontalLayout_452.setSpacing(0)
+        self.horizontalLayout_452.setObjectName(u"horizontalLayout_452")
+        self.horizontalLayout_452.setContentsMargins(11, 0, 0, 0)
+        self.checkBox = QCheckBox(self.frame_121)
+        self.checkBox.setObjectName(u"checkBox")
+        self.checkBox.setMinimumSize(QSize(35, 0))
+        self.checkBox.setMaximumSize(QSize(35, 16777215))
+        self.checkBox.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+
+        self.horizontalLayout_452.addWidget(self.checkBox)
+
+
+        self.horizontalLayout_360.addWidget(self.frame_121)
+
+
+        self.horizontalLayout_359.addWidget(self.widget_250)
+
+        self.widget_251 = QWidget(self.ThreatRow1)
+        self.widget_251.setObjectName(u"widget_251")
+        sizePolicy2.setHeightForWidth(self.widget_251.sizePolicy().hasHeightForWidth())
+        self.widget_251.setSizePolicy(sizePolicy2)
+        self.widget_251.setMinimumSize(QSize(354, 0))
+        self.widget_251.setMaximumSize(QSize(354, 16777215))
+        self.widget_251.setSizeIncrement(QSize(0, 0))
+        self.horizontalLayout_361 = QHBoxLayout(self.widget_251)
+        self.horizontalLayout_361.setSpacing(0)
+        self.horizontalLayout_361.setObjectName(u"horizontalLayout_361")
+        self.horizontalLayout_361.setContentsMargins(0, 0, 0, 0)
+        self.frame_122 = QFrame(self.widget_251)
+        self.frame_122.setObjectName(u"frame_122")
+        self.frame_122.setFrameShape(QFrame.StyledPanel)
+        self.frame_122.setFrameShadow(QFrame.Raised)
+        self.horizontalLayout_453 = QHBoxLayout(self.frame_122)
+        self.horizontalLayout_453.setSpacing(0)
+        self.horizontalLayout_453.setObjectName(u"horizontalLayout_453")
+        self.horizontalLayout_453.setContentsMargins(11, 0, 11, 0)
+        self.ThreatPathRow1 = QLabel(self.frame_122)
+        self.ThreatPathRow1.setObjectName(u"ThreatPathRow1")
+        self.ThreatPathRow1.setWordWrap(True)
+
+        self.horizontalLayout_453.addWidget(self.ThreatPathRow1)
+
+
+        self.horizontalLayout_361.addWidget(self.frame_122)
+
+
+        self.horizontalLayout_359.addWidget(self.widget_251)
+
+        self.widget_313 = QWidget(self.ThreatRow1)
+        self.widget_313.setObjectName(u"widget_313")
+        sizePolicy2.setHeightForWidth(self.widget_313.sizePolicy().hasHeightForWidth())
+        self.widget_313.setSizePolicy(sizePolicy2)
+        self.widget_313.setMinimumSize(QSize(354, 0))
+        self.widget_313.setMaximumSize(QSize(354, 16777215))
+        self.horizontalLayout_362 = QHBoxLayout(self.widget_313)
+        self.horizontalLayout_362.setSpacing(0)
+        self.horizontalLayout_362.setObjectName(u"horizontalLayout_362")
+        self.horizontalLayout_362.setContentsMargins(0, 0, 0, 0)
+        self.frame_155 = QFrame(self.widget_313)
+        self.frame_155.setObjectName(u"frame_155")
+        self.frame_155.setFrameShape(QFrame.StyledPanel)
+        self.frame_155.setFrameShadow(QFrame.Raised)
+        self.horizontalLayout_454 = QHBoxLayout(self.frame_155)
+        self.horizontalLayout_454.setSpacing(0)
+        self.horizontalLayout_454.setObjectName(u"horizontalLayout_454")
+        self.horizontalLayout_454.setContentsMargins(-1, 0, -1, 0)
+        self.ThreatInformationRow1 = QLabel(self.frame_155)
+        self.ThreatInformationRow1.setObjectName(u"ThreatInformationRow1")
+        self.ThreatInformationRow1.setWordWrap(True)
+
+        self.horizontalLayout_454.addWidget(self.ThreatInformationRow1)
+
+
+        self.horizontalLayout_362.addWidget(self.frame_155)
+
+
+        self.horizontalLayout_359.addWidget(self.widget_313)
+
+        self.widget_314 = QWidget(self.ThreatRow1)
+        self.widget_314.setObjectName(u"widget_314")
+        self.widget_314.setMinimumSize(QSize(120, 0))
+        self.widget_314.setMaximumSize(QSize(120, 16777215))
+        self.widget_314.setSizeIncrement(QSize(0, 0))
+        self.horizontalLayout_363 = QHBoxLayout(self.widget_314)
+        self.horizontalLayout_363.setSpacing(0)
+        self.horizontalLayout_363.setObjectName(u"horizontalLayout_363")
+        self.horizontalLayout_363.setContentsMargins(0, 0, 0, 0)
+        self.frame_156 = QFrame(self.widget_314)
+        self.frame_156.setObjectName(u"frame_156")
+        self.frame_156.setFrameShape(QFrame.StyledPanel)
+        self.frame_156.setFrameShadow(QFrame.Raised)
+        self.horizontalLayout_455 = QHBoxLayout(self.frame_156)
+        self.horizontalLayout_455.setSpacing(0)
+        self.horizontalLayout_455.setObjectName(u"horizontalLayout_455")
+        self.horizontalLayout_455.setContentsMargins(-1, 0, -1, 0)
+        self.ScanTypeRow1 = QLabel(self.frame_156)
+        self.ScanTypeRow1.setObjectName(u"ScanTypeRow1")
+
+        self.horizontalLayout_455.addWidget(self.ScanTypeRow1)
+
+
+        self.horizontalLayout_363.addWidget(self.frame_156)
+
+
+        self.horizontalLayout_359.addWidget(self.widget_314)
+
+
+        self.formLayout.setWidget(0, QFormLayout.LabelRole, self.ThreatRow1)
